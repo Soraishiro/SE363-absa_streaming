@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+.venv/
+env/
+.env/
+
+# Environment Variables & Secrets
+.env
+.env.*
+!.env.example
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS Generated
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Airflow
+logs/
+airflow-webserver.pid
+standalone_admin_password.txt
+
+# Docker
+docker-compose.override.yml
+
+# Project Specific - Large Data & Models
+# Hugging Face Cache
+hf_cache/
+
+# Model Checkpoints
+checkpoints/
+
+# Downloaded Models
+models/
+
+# Data Directories (Videos, Frames, DB files)
+data/
+data/video/
+data/frames/
+
+# Spark
+spark-warehouse/
+derby.log
+metastore_db/
+
+# Temporary files
+tmp/
